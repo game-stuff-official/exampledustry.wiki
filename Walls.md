@@ -55,7 +55,7 @@ flashHit: true
 flashColor: ff0000 // Red flash
 ```
 # Laser Absorbing Wall
-An example of this kind of wall is the [plastanium wall].(https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Blocks.java#L1547)
+An example of this kind of wall is the [plastanium wall](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Blocks.java#L1547).
 
 Walls that absorb lasers don't use a property that is owned by `Wall`. 
 `absorbLasers` is owned by `Block` and can be used by `Wall` because `Wall` extends `Block`
