@@ -16,13 +16,20 @@
 | deflectSound | Sound | none | Sound played when deflecting bullets. |
 ---
 # Basic Walls
+
+**Examples**
+* [Copper Wall](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Blocks.java#L1516) from Mindustry's source code.
+* [Lead Wall](https://github.com/game-stuff-official/exampledustry/blob/master/content/blocks/walls/lead-wall.hjson) from Exampledustry.
 ```
 name: "Boring Wall"
 scaledHealth: 1400
 type: wall
 ```
 # Lightning Walls
-Walls can emit lightning. An example of a lightning emitting wall is the [surge wall](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Blocks.java#L1582)
+**Examples**
+* [Surge Wall](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Blocks.java#L1582) from Mindustry's Source Code
+* [Silicon Wall](https://github.com/game-stuff-official/exampledustry/blob/master/content/blocks/walls/silicon-wall.hjson) from Exampledustry.
+Walls can emit lightning.
 ```
 name: "Wall that probably has surge in it"
 type: wall
