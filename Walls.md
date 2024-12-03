@@ -1,9 +1,8 @@
-# Walls
 `Wall` extends `Block`, which means that a `Wall` can access any properties that `Block` has.
 * See the [Mindustry Wiki](https://mindustrygame.github.io/wiki/Modding%20Classes/Wall/)'s page for Wall.
 * Example of a wall from the [Exampledustry Mod](https://github.com/game-stuff-official/exampledustry/blob/master/content/blocks/walls/silicon-wall.hjson)
 * Wall class in the [Mindustry Source Code](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/world/blocks/defense/Wall.java#L17)
-## Unique Properties
+# Unique Properties
 | Property Name | Value Type | Default | What Does It Mean? |
 | --- | :---: | :---: | --- |
 | lightningChance | Float Between (0-1) | -1 (off) | The chance that lightning will strike from the wall upon being damaged. |
@@ -15,13 +14,14 @@
 | flashHit | boolean | false | Draw flashing light when hit if enabled. |
 | flashColor | Hex Color | ffffff | Color for the block to flash when hit. |
 | deflectSound | Sound | none | Sound played when deflecting bullets. |
-## Basic Walls
+---
+# Basic Walls
 ```
 name: "Boring Wall"
 scaledHealth: 1400
 type: wall
 ```
-## Lightning Walls
+# Lightning Walls
 Walls can emit lightning. An example of a lightning emitting wall is the [surge wall](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Blocks.java#L1582)
 ```
 name: "Wall that probably has surge in it"
@@ -33,7 +33,7 @@ lightningLength: 200 // Careful with these values, they could lag your game.
 lightningColor: 4096ff // A nice light blue color.
 lightningSound: spark // This is the default sound.
 ```
-## Deflecting Walls
+# Deflecting Walls
 Walls can deflect bullets. An example of a deflecting wall is the [phase wall](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Blocks.java#L1567).
 
 Walls can have a chance to deflect bullets.
@@ -47,7 +47,7 @@ chanceDeflect: 0.5 // Bullets will deflect half of the time
 flashHit: true
 flashColor: ff0000 // Red flash
 ```
-## Laser Absorbing Wall
+# Laser Absorbing Wall
 An example of this kind of wall is the [plastanium wall].(https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Blocks.java#L1547)
 
 Walls that absorb lasers don't use a property that is owned by `Wall`. 
@@ -59,8 +59,8 @@ type: wall
 absorbLasers: true
 ```
 ___
-## Tips and Tricks
-### `scaledHealth`
+# Tips and Tricks
+## `scaledHealth`
 `scaledHealth` is a property of `Block`. 
 `scaledHealth` can be used instead of `health` to make your wall's health more consistent. It multiplies the health of the block by its area. You will still have to make `scaledHealth` the same across all walls of the same type, you just don't have to multiply their `health`.
 
