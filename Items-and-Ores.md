@@ -49,6 +49,6 @@ Example from [Exampledustry]
     color: ffffff
     explosiveness: 200
 ```
-TODO Record Explodium exploding in a container
+![Explodium Exploding](https://github.com/user-attachments/assets/30942bf4-fa50-43e4-a51a-a05020cd84bd)
 # Ores
 TODO
