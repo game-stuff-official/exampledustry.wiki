@@ -6,7 +6,8 @@ Items are used to create items and ores.
 * **Resources**
   * Mindustry [source code](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/type/Item.java) for the class `Item`.
   * Mindustry's [Items](https://github.com/LixieWulf/Allure/blob/master/content/items/baenite.hjson).java.
-  * Official Mindustry [Wiki](https://mindustrygame.github.io/wiki/Modding%20Classes/Item/}.
+  * Official Mindustry [Wiki](https://mindustrygame.github.io/wiki/Modding%20Classes/Item/).
+
 
 # Unique Properties
 | Property | Type | Default | What it means |
