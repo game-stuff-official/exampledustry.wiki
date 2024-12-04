@@ -1,0 +1,53 @@
+Items are used to create items and ores. 
+
+* **Examples**
+  * Allure's [baenite](https://github.com/LixieWulf/Allure/blob/master/content/items/baenite.hjson).
+  * Exampledustry's Harcite (In Progress)
+* **Resources**
+  * Mindustry [source code](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/type/Item.java) for the class `Item`.
+  * Mindustry's [Items](https://github.com/LixieWulf/Allure/blob/master/content/items/baenite.hjson).java.
+  * Official Mindustry [Wiki](https://mindustrygame.github.io/wiki/Modding%20Classes/Item/}.
+
+# Unique Properties
+| Property | Type | Default | What it means |
+| --- | :---: | :---: | --- |
+| color | Hex Color | ffffff | This is the color that the item will be in sorters, item sources and the ore on the mini map.|
+| explosiveness | Float | 0 | How explosive the item is. |
+| flammability | Float | 0 | How flammable the item is. |
+| radioactivity | Float | 0 | How radioactive the item is. |
+| charge | Float | 0 | How charged the item is. |
+| hardness | Integer | 0 | How strong a drill needs to be to drill this item. |
+| cost | Float | 1 | Used for calculating build times of blocks. 1 cost = 1 tick. |
+| healthScaling | Float | 0 | When this item is in the build cost, the blocks default health is multiplied by the healthScaling. Health scaling of items add, not multiply. |
+| lowPriority | Boolean | false | If other ores will be mined by drills first. |
+| frames | Integer | 0 | Amount of frames in the item's animation. Leave at zero to turn off animation.|
+| transitionFrames | Integer | 0 | Number of auto generated frames between each frame. |
+| frame time | Float | 5 | How many ticks in-between animation frames. |
+| buildable | Boolean | true | Set true if this building is used in building. If this is set to false it will be incinerated in cores. |
+| hidden | Boolean | false | If the item wont show up in any planet's resource selection screen.|
+| hiddenOnPlanets | ??? | null | Deprecated. |
+
+# Items
+Set an item by setting `type: item` or don't specify `type` at all.
+
+Examples of a basic item
+```
+name: Generic Red Ore
+description: An ore. It's red.
+type: item
+color: ff0000
+```
+## Fun Properties
+All the extra properties aren't just for show. They actually affect their behavior in game. Most of these behaviors are when they are destroyed in containers or units. That's how you get bomber flares holding blast powder.
+### `explosiveness`
+Example from [Exampledustry]
+```
+    name: Explodium
+    description: Dangerous item, there's no reason to have this in your possession.
+    type: item
+    color: ffffff
+    explosiveness: 200
+```
+TODO Record Explodium exploding in a container
+# Ores
+TODO
