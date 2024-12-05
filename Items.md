@@ -30,16 +30,26 @@ Items are the most important part of Mindustry. I will fight you on this.
 | hidden | Boolean | false | If the item wont show up in any planet's resource selection screen.|
 | hiddenOnPlanets | ??? | null | Deprecated. |
 
-# Items
+# File Location and Naming Conventions
+Items should go into the `content/items` folder. 
+
+Sprites should go into the `content/items` folder
+
+## Ores
+If your item will be mined from an ore you should name the ore after the item like this: `ore-[item-name].hjson
+Read more about [[Ores]]
+
+# Basic Items
 Set an item by setting `type: item`.
 
-Examples of a basic item
+Example of a basic item
 ```
 name: Generic Red Item
 description: An item. It's red.
 type: item
 color: ff0000
 ```
+
 ## Fun Properties
 All the extra properties aren't just for show. They actually affect their behavior in game. Most of these behaviors are when they are destroyed in containers or units. That's how you get bomber flares holding blast powder.
 ### `explosiveness`
