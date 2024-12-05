@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This page may be unreliable. It is not fact checked.
+
 Ores are `OverlayFloor`s that drop items when being mined with a drill with the appropriate tier.
 
 * Examples
@@ -75,5 +78,3 @@ Make note that the item controls the hardness of your ore.
 
 > [!WARNING]
 > The correct `type:` for an ore block is unclear at the moment. Please clarify in this wiki if you know the correct type to use. `OverlayFloor` works but other types are also use able.
-
-# Unfinished Article. Do something about if if you don't like this message.
