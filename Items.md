@@ -1,8 +1,10 @@
-Items are used to create items and ores. 
+Items are the most important part of Mindustry. I will fight you on this.
 
 * **Examples**
   * Allure's [baenite](https://github.com/LixieWulf/Allure/blob/master/content/items/baenite.hjson).
-  * Exampledustry's Harcite (In Progress)
+  * Exampledustry's [Harcite](https://github.com/game-stuff-official/exampledustry/blob/master/content/items/harcite.hjson)
+
+![Harcite](https://github.com/game-stuff-official/exampledustry/blob/master/sprites/items/harcite.png?raw=true)
 * **Resources**
   * Mindustry [source code](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/type/Item.java) for the class `Item`.
   * Mindustry's [Items](https://github.com/LixieWulf/Allure/blob/master/content/items/baenite.hjson).java.
@@ -29,19 +31,19 @@ Items are used to create items and ores.
 | hiddenOnPlanets | ??? | null | Deprecated. |
 
 # Items
-Set an item by setting `type: item` or don't specify `type` at all.
+Set an item by setting `type: item`.
 
 Examples of a basic item
 ```
-name: Generic Red Ore
-description: An ore. It's red.
+name: Generic Red Item
+description: An item. It's red.
 type: item
 color: ff0000
 ```
 ## Fun Properties
 All the extra properties aren't just for show. They actually affect their behavior in game. Most of these behaviors are when they are destroyed in containers or units. That's how you get bomber flares holding blast powder.
 ### `explosiveness`
-Example from [Exampledustry]
+Example from [Exampledustry](https://github.com/game-stuff-official/exampledustry/blob/master/content/items/harcite.hjson)
 ```
     name: Explodium
     description: Dangerous item, there's no reason to have this in your possession.
@@ -50,5 +52,3 @@ Example from [Exampledustry]
     explosiveness: 200
 ```
 ![Explodium Exploding](https://github.com/user-attachments/assets/30942bf4-fa50-43e4-a51a-a05020cd84bd)
-# Ores
-TODO
