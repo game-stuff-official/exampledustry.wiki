@@ -1,6 +1,8 @@
 `Wall` extends `Block`, which means that a `Wall` can access any properties that `Block` has.
 * See the [Mindustry Wiki](https://mindustrygame.github.io/wiki/Modding%20Classes/Wall/)'s page for Wall.
-* Example of a wall from the [Exampledustry Mod](https://github.com/game-stuff-official/exampledustry/blob/master/content/blocks/walls/silicon-wall.hjson)
+* Large Silicon Wall from [Exampledustry Mod](https://github.com/game-stuff-official/exampledustry/blob/master/content/blocks/walls/silicon-wall.hjson)
+
+![Large Silicon Wall](https://github.com/game-stuff-official/exampledustry/blob/master/sprites/blocks/walls/silicon-wall-large.png)
 * Wall class in the [Mindustry Source Code](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/world/blocks/defense/Wall.java#L17)
 # Unique Properties
 | Property Name | Value Type | Default | What Does It Mean? |
@@ -19,19 +21,40 @@
 
 **Examples**
 * [Copper Wall](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Blocks.java#L1516) from Mindustry's source code.
-* [Lead Wall](https://github.com/game-stuff-official/exampledustry/blob/master/content/blocks/walls/lead-wall.hjson) from Exampledustry.
+
+![Large Copper Wall](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/blocks/walls/copper-wall-large.png)
+* [Large Lead Wall](https://github.com/game-stuff-official/exampledustry/blob/master/content/blocks/walls/lead-wall.hjson) from Exampledustry.
+
+![Large Lead Wall](https://github.com/game-stuff-official/exampledustry/blob/master/sprites/blocks/walls/lead-wall-large.png)
 ```
-name: "Boring Wall"
-scaledHealth: 1400
+name: "Large Lead Wall"
+scaledHealth: 80
 type: wall
+requirements: [
+  lead/24
+]
+
+// Research
+research: {
+    // Large lead wall will be the child of lead wall.
+    parent: lead-wall
+    // Lead must be researched to use the wall
+    objectives: [
+       lead
+    ]
+}
 ```
 # Lightning Walls
 **Examples**
 * [Surge Wall](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Blocks.java#L1582) from Mindustry's Source Code
+
+![Large Surge Wall](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/blocks/walls/surge-wall-large.png)
 * [Silicon Wall](https://github.com/game-stuff-official/exampledustry/blob/master/content/blocks/walls/silicon-wall.hjson) from Exampledustry.
-Walls can emit lightning.
+
+![Large Silicon Wall](https://github.com/game-stuff-official/exampledustry/blob/master/sprites/blocks/walls/silicon-wall-large.png?raw=true)
+Walls can emit lightning if it's properties are set correctly.
 ```
-name: "Wall that probably has surge in it"
+name: Large Shocking
 type: wall
 ...
 lightningChance: 1 // Will always strike when Hit.
@@ -42,6 +65,8 @@ lightningSound: spark // This is the default sound.
 ```
 # Deflecting Walls
 Walls can deflect bullets. An example of a deflecting wall is the [phase wall](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Blocks.java#L1567).
+
+![Large Phase Wall](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/blocks/walls/phase-wall-large.png?raw=true)
 
 Walls can have a chance to deflect bullets.
 
@@ -56,6 +81,8 @@ flashColor: ff0000 // Red flash
 ```
 # Laser Absorbing Wall
 An example of this kind of wall is the [plastanium wall](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Blocks.java#L1547).
+
+![Large Plastanium Wall](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/blocks/walls/plastanium-wall-large.png?raw=true)
 
 Walls that absorb lasers don't use a property that is owned by `Wall`. 
 `absorbLasers` is owned by `Block` and can be used by `Wall` because `Wall` extends `Block`
