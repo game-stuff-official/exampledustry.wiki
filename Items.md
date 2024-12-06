@@ -40,13 +40,12 @@ If your item will be mined from an ore you should name the ore after the item li
 Read more about [[Ores]]
 
 # Basic Items
-Set an item by setting `type: item`.
+To create an item do not set `type` to anything.
 
 Example of a basic item
 ```
 name: Generic Red Item
 description: An item. It's red.
-type: item
 color: ff0000
 ```
 
@@ -57,7 +56,6 @@ Example from [Exampledustry](https://github.com/game-stuff-official/exampledustr
 ```
     name: Explodium
     description: Dangerous item, there's no reason to have this in your possession.
-    type: item
     color: ffffff
     explosiveness: 200
 ```
