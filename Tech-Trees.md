@@ -9,6 +9,7 @@ The root of a tech tree is the very first node. You begin with it unlocked and a
 To set something to be the root of your tech tree you use the `research:` property.
 ```
 name: Ormalute
+
 research: {
   root: true
 }
@@ -25,5 +26,20 @@ name: Lead Conveyor
 
 research: {
   parent: core-ormalute
+}
+```
+# Objectives
+Objectives are like secondary `parent:` nodes, except they are not connected. 
+
+Use the `objectives:` array to add objectives.
+```
+name: Block
+
+research:{
+  parent: lead-conveyor
+  objectives: [
+    lead,
+    copper
+  ]
 }
 ```
