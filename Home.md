@@ -10,14 +10,13 @@ Ohno! it's empty. If you believe you're a good fit feel free to peer review some
 If you believe that you are qualified and a reliable source of information you are encouraged to peer review these pages. Even small reviews that improve the page are still improvements.
 * [[Items]]
 * [[Walls]]
+* [[Exploding Blocks]]
 ## Pages on write list.
 These pages are in the process of being written. They are unfinished and probably contain unreliable or unhelpful.
 * Being Written
   * [[Ores]]
 * Need Written
   * Turrets
-  * A page about using `destroyBullet`
-    * Using `destroyBullet` in blocks to make them explode
   * Tech Trees
 ## Things that need done.
 * Create a title graphic and icon.
