@@ -69,4 +69,12 @@ alwaysUnlocked: true
 [Vdulk's Source Code](https://github.com/game-stuff-official/exampledustry/blob/master/content/units/core/vdulk.hjson)
 
 # Research Costs
-//TODO
+The default research cost for modded content is always rounded to the nearest 100.
+
+The function for calculating research costs looks like this at the time of writing.
+```
+int quantity = Mathf.round(60 * researchCostMultiplier + Mathf.pow(requirements[i].amount, 1.11f) * 20 * researchCostMultiplier * researchCostMultipliers.get(requirements[i].item, 1f), 10);
+```
+
+Use `researchCostMultiplier` to multiply the cost of researching.
+ 
