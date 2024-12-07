@@ -1,0 +1,14 @@
+> [!Caution]
+> Page under construction
+
+The tech Tree is an integral part of any Mindustry mod. If you had strong turrets immediately then the game becomes too easy and is not fun anymore. Plus, the added sense of progression and gradual discovery keeps the player interested and engaged.
+
+# Root
+The root of a tech tree is the very first node. You begin with it unlocked and all other nodes connect to it in some way. In Mindustry and in most AEMs(Alternate Environment Mods) the root is the first stage of the core. On Serpulo it is Shard and on Erikeir its Bastion.
+
+To set something to be the root of your tech tree you use the `research:` property.
+```
+research: {
+  root: true
+}
+```
