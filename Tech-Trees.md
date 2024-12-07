@@ -14,13 +14,18 @@ research: {
   root: true
 }
 ```
+
+![Screenshot 2024-12-07 4 52 51 PM](https://github.com/user-attachments/assets/4de25b98-7384-4d47-b709-7a6a377e016b)
+
+[Ormalute's source code](https://github.com/game-stuff-official/exampledustry/blob/master/content/blocks/cores/core-ormalute.hjson)
+
 > [!Note]
-> You may notice that your core's icon is missing its team color in the UI. If you know how to fix this please get in touch.
+> You may notice that your core's icon is missing its team color in the UI. To fix this add a `[name]-full` sprite.
 # Adding Nodes to the tech tree.
 
 Adding nodes to the tech tree is easy.
 
-Simply add the parent node to the `parent:` property of the `research` object.
+Simply add the parent node to the `parent:` property of the `research:` object.
 ```
 name: Lead Conveyor
 
@@ -28,18 +33,40 @@ research: {
   parent: core-ormalute
 }
 ```
+Any items in `requirements:` will need to be researched as well.
+
+![Screenshot 2024-12-07 4 45 15 PM](https://github.com/user-attachments/assets/116ef0bc-7c2d-4978-bc29-a8027f367229)
+
+[Lead Conveyor's source code](https://github.com/game-stuff-official/exampledustry/blob/master/content/blocks/distribution/lead-conveyor.hjson)
+
 # Objectives
-Objectives are like secondary `parent:` nodes, except they are not connected. 
+Objectives are like secondary `parent:` nodes, except they are not connected.
 
 Use the `objectives:` array to add objectives.
 ```
-name: Block
+name: Harcite Wall
 
 research:{
-  parent: lead-conveyor
+  parent: lead-wall
   objectives: [
-    lead,
-    copper
+    geode-cracker
   ]
 }
 ```
+Only uncompleted objectives will appear in the tech-tree.
+
+[Harcite Wall's source code](https://github.com/game-stuff-official/exampledustry/blob/master/content/blocks/walls/harcite-wall.hjson)
+
+# Non Unlockables
+Some content such as core units shouldn't have to be unlocked in the tech tree. They should be unlocked with the core. Core units also don't show in the tech tree.
+
+To make a content that is always unlocked use the `alwaysUnlocked:` property.
+Don't add a `research:` property if you do not want your content to appear in the tech tree.
+```
+name: Vdulk
+alwaysUnlocked: true
+```
+[Vdulk's Source Code](https://github.com/game-stuff-official/exampledustry/blob/master/content/units/core/vdulk.hjson)
+
+# Research Costs
+//TODO
