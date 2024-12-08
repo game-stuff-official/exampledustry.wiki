@@ -11,11 +11,11 @@ If you believe that you are qualified and a reliable source of information you a
 * [[Items]]
 * [[Walls]]
 * [[Exploding Blocks]]
+* [[Tech Trees]]
 ## Pages on write list.
 These pages are in the process of being written. They are unfinished and probably contain unreliable or unhelpful.
 * Being Written
   * [[Ores]]
-  * [[Tech Trees]]
 * Need Written
   * Turrets
 ## Things that need done.
