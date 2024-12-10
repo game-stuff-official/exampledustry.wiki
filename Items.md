@@ -7,8 +7,8 @@ Items are the most important part of Mindustry. I will fight you on this.
 ![Harcite](https://github.com/game-stuff-official/exampledustry/blob/master/sprites/items/harcite.png?raw=true)
 * **Resources**
   * Mindustry [source code](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/type/Item.java) for the class `Item`.
-  * Mindustry's [Items](https://github.com/LixieWulf/Allure/blob/master/content/items/baenite.hjson).java.
-  * Official Mindustry [Wiki](https://mindustrygame.github.io/wiki/Modding%20Classes/Item/).
+  * Mindustry's [Items](https://github.com/Anuken/Mindustry/blob/master/core/src/mindustry/content/Items.java).java.
+  * Official Mindustry [Wiki](https://mindustrygame.github.io/wiki/Modding%20Classes/Item/) on items.
 
 
 # Unique Properties
