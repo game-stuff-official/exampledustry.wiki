@@ -38,7 +38,7 @@
 | drawer | DrawBlock | DrawDefault() | What drawer the crafter will use when being displayed in game. |
 
 # Naming Conventions and File Location
-Your crafter should go in `content/blocks/production/[name].hjson`. Your sprites should go in `sprites/blocks/production/[name].png`
+Your crafter should go in `content/blocks/crafting/[name].hjson`. Your sprites should go in `sprites/blocks/crafting/[name].png`
 
 ## Sprites needed
 Some crafters require multiple sprites. 
