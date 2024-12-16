@@ -1,7 +1,4 @@
-> [!CAUTION]
-> This page may be unreliable. It is not fact checked.
-
-Ores are `OverlayFloor`s that drop items when being mined with a drill with the appropriate tier.
+Ores are `OreBlock`s that drop items when being mined with a drill with the appropriate tier. Ores with higher `hardness:` need stronger drills and are drilled slower.
 
 * Examples
   * Exampledustry's [Harcite](https://github.com/game-stuff-official/exampledustry/blob/master/content/blocks/enviornment/ores/ore-explodium.hjson)
@@ -43,11 +40,11 @@ The amount of sprites you will need for your ore is dependent on `variants:` in 
 | hasColor      | Boolean   | true    | If true, the block's color will be shown on the mini map. | 
 | mapColor      | Hex Color | 000000  | Color used in the mini map. |
 
-Note that ores extend `Block` so you can use any property that is owned by block.
+Note that `OreBlock` extends `Block` so you can use any property that is owned by `Block`.
 
 # Code 
 
-Ores extend `Block` so you can use any property that the `Block` class owns.
+Ores extend `Block` so you can use any property that the `Block` class owns but not all properties will work.
 
 ## Items and Ores work Together.
 Each ore has a specified `itemDrop:` property in its code. This is the item your ore will drop when mined.
@@ -71,10 +68,7 @@ type: item
 color: 7248a8
 radioactivity: 1
 charge: 5
-hardness: 5
+hardness: 6
 cost: 10
 ```
-Make note that the item controls the hardness of your ore.
-
-> [!WARNING]
-> The correct `type:` for an ore block is unclear at the moment. Please clarify in this wiki if you know the correct type to use. `OverlayFloor` works but other types are also use able.
+Make note that the item controls the hardness of your ore for some reason.
